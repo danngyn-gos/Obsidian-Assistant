@@ -1,5 +1,5 @@
 import streamlit as st
-from backend.retrieve_agent import run_llm
+from rag.retriever import run_llm
 from dotenv import load_dotenv
 
 load_dotenv()
