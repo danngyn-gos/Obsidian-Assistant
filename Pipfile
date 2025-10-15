@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain = "*"
+langchain-core = "*"
+langchain-community = "*"
+dotenv = "*"
+langchain-openai = "*"
+langsmith = "*"
+langchain-chroma = "*"
+unstructured = {extras = ["md"], version = "*"}
+chromadb = "*"
+libmagic = "*"
+langchain-ollama = "*"
+streamlit = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.10"
